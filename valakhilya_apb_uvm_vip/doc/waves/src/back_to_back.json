@@ -1,0 +1,96 @@
+{
+  "head": {
+    "text": "Back-to-back writes, zero wait states"
+  },
+  "bands": [
+    {
+      "from": 1,
+      "to": 2,
+      "label": "setup",
+      "kind": "setup"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": "access",
+      "kind": "access"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": "setup",
+      "kind": "setup"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": "access",
+      "kind": "access"
+    }
+  ],
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "pppppppppp"
+    },
+    {
+      "name": "presetn",
+      "wave": "1111111111"
+    },
+    {
+      "name": "psel",
+      "wave": "0111100000"
+    },
+    {
+      "name": "penable",
+      "wave": "0010100000"
+    },
+    {
+      "name": "pwrite",
+      "wave": "0111100000"
+    },
+    {
+      "name": "paddr",
+      "wave": "..........",
+      "spans": [
+        {
+          "from": 1,
+          "to": 3,
+          "label": "'h1000"
+        },
+        {
+          "from": 3,
+          "to": 5,
+          "label": "'h2000"
+        }
+      ]
+    },
+    {
+      "name": "pwdata",
+      "wave": "..........",
+      "spans": [
+        {
+          "from": 1,
+          "to": 3,
+          "label": "'hCAFEF00D"
+        },
+        {
+          "from": 3,
+          "to": 5,
+          "label": "'hA5A5A5A5"
+        }
+      ]
+    },
+    {
+      "name": "pready",
+      "wave": "0010100000"
+    },
+    {
+      "name": "pslverr",
+      "wave": "0000000000"
+    }
+  ],
+  "foot": {
+    "text": "penable falls for one cycle between transfers; psel stays high, so no idle cycle is inserted"
+  }
+}

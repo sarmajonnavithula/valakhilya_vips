@@ -1,0 +1,70 @@
+{
+  "head": {
+    "text": "APB4 read answered with pslverr after two wait states"
+  },
+  "bands": [
+    {
+      "from": 2,
+      "to": 3,
+      "label": "setup",
+      "kind": "setup"
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "label": "access",
+      "kind": "access"
+    }
+  ],
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "ppppppppp"
+    },
+    {
+      "name": "presetn",
+      "wave": "111111111"
+    },
+    {
+      "name": "psel",
+      "wave": "001111000"
+    },
+    {
+      "name": "penable",
+      "wave": "000111000"
+    },
+    {
+      "name": "pwrite",
+      "wave": "000000000"
+    },
+    {
+      "name": "paddr",
+      "wave": "xx====xxx",
+      "data": [
+        "'h2004"
+      ]
+    },
+    {
+      "name": "pprot",
+      "wave": "xx====xxx",
+      "data": [
+        "3'b010"
+      ]
+    },
+    {
+      "name": "pready",
+      "wave": "000001000"
+    },
+    {
+      "name": "prdata",
+      "wave": "xxxxxxxxx"
+    },
+    {
+      "name": "pslverr",
+      "wave": "000001000"
+    }
+  ],
+  "foot": {
+    "text": "pslverr is sampled only in the completing cycle, together with pready"
+  }
+}

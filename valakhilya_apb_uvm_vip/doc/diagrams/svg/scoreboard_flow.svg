@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="900" viewBox="0 0 1140 900" font-family="Helvetica,Arial,sans-serif">
+<defs><marker id="arw" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#64748b"/></marker></defs>
+<rect width="1140" height="900" fill="#ffffff"/>
+<text x="570.0" y="30" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2733">valakhilya_apb_uvm_vip_scoreboard - checking flow</text>
+<line x1="24" y1="44" x2="1116" y2="44" stroke="#e6eaf0" stroke-width="1"/>
+<line x1="580" y1="146" x2="580" y2="186" stroke="#64748b" stroke-width="1.2"  marker-end="url(#arw)"/>
+<line x1="770" y1="211" x2="810" y2="211" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arw)"/>
+<text x="790" y="205" text-anchor="middle" font-size="10" fill="#64748b" stroke="#ffffff" stroke-width="3" paint-order="stroke">yes</text>
+<line x1="580" y1="236" x2="580" y2="278" stroke="#64748b" stroke-width="1.2"  marker-end="url(#arw)"/>
+<text x="580" y="251" text-anchor="middle" font-size="10" fill="#64748b" stroke="#ffffff" stroke-width="3" paint-order="stroke">no</text>
+<line x1="580" y1="328" x2="270" y2="360" stroke="#64748b" stroke-width="1.2"  marker-end="url(#arw)"/>
+<text x="425" y="338" text-anchor="middle" font-size="10" fill="#64748b" stroke="#ffffff" stroke-width="3" paint-order="stroke">write</text>
+<line x1="580" y1="328" x2="870" y2="352" stroke="#64748b" stroke-width="1.2"  marker-end="url(#arw)"/>
+<text x="725" y="334" text-anchor="middle" font-size="10" fill="#64748b" stroke="#ffffff" stroke-width="3" paint-order="stroke">read</text>
+<line x1="270" y1="424" x2="580" y2="462" stroke="#64748b" stroke-width="1.2"  marker-end="url(#arw)"/>
+<line x1="870" y1="432" x2="580" y2="462" stroke="#64748b" stroke-width="1.2"  marker-end="url(#arw)"/>
+<line x1="580" y1="512" x2="870" y2="552" stroke="#64748b" stroke-width="1.2"  marker-end="url(#arw)"/>
+<text x="725" y="526" text-anchor="middle" font-size="10" fill="#64748b" stroke="#ffffff" stroke-width="3" paint-order="stroke">yes</text>
+<line x1="580" y1="512" x2="580" y2="660" stroke="#64748b" stroke-width="1.2"  marker-end="url(#arw)"/>
+<text x="580" y="580" text-anchor="middle" font-size="10" fill="#64748b" stroke="#ffffff" stroke-width="3" paint-order="stroke">no</text>
+<line x1="870" y1="624" x2="580" y2="660" stroke="#64748b" stroke-width="1.2"  marker-end="url(#arw)"/>
+<line x1="580" y1="724" x2="970" y2="760" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arw)"/>
+<rect x="390" y="96" width="380" height="50" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,3"/>
+<text x="580" y="117.8" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2733">transfer from the master analysis port</text>
+<text x="580" y="132.3" text-anchor="middle" font-size="10.3" font-weight="400" fill="#1f2733">or the slave analysis port</text>
+<rect x="390" y="186" width="380" height="50" rx="8" fill="#fff7ed" stroke="#c2741a" stroke-width="1.4" stroke-dasharray="0"/>
+<text x="580" y="215.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2733">reset event seen?</text>
+<rect x="810" y="178" width="300" height="66" rx="8" fill="#edf7ee" stroke="#3f8a52" stroke-width="1.2" stroke-dasharray="0"/>
+<text x="960" y="207.8" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2733">clear memory and counters</text>
+<text x="960" y="222.3" text-anchor="middle" font-size="10.3" font-weight="400" fill="#1f2733">seed register space from RAL</text>
+<rect x="390" y="278" width="380" height="50" rx="8" fill="#fff7ed" stroke="#c2741a" stroke-width="1.4" stroke-dasharray="0"/>
+<text x="580" y="307.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2733">direction write?</text>
+<rect x="60" y="360" width="420" height="64" rx="8" fill="#edf7ee" stroke="#3f8a52" stroke-width="1.2" stroke-dasharray="0"/>
+<text x="270" y="396.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2733">apply write strobes to expected_memory</text>
+<rect x="660" y="352" width="420" height="80" rx="8" fill="#edf7ee" stroke="#3f8a52" stroke-width="1.2" stroke-dasharray="0"/>
+<text x="870" y="388.8" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2733">compare known bytes with expected_memory</text>
+<text x="870" y="403.3" text-anchor="middle" font-size="10.3" font-weight="400" fill="#1f2733">an unknown word is an uninitialised read</text>
+<rect x="390" y="462" width="380" height="50" rx="8" fill="#fff7ed" stroke="#c2741a" stroke-width="1.4" stroke-dasharray="0"/>
+<text x="580" y="491.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2733">register model present?</text>
+<rect x="660" y="552" width="420" height="72" rx="8" fill="#f4eefc" stroke="#7b57a8" stroke-width="1.2" stroke-dasharray="0"/>
+<text x="870" y="584.8" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2733">compare the mirror, maintained by</text>
+<text x="870" y="599.3" text-anchor="middle" font-size="10.3" font-weight="400" fill="#1f2733">the register predictor, with the bus</text>
+<rect x="390" y="660" width="380" height="64" rx="8" fill="#fff7ed" stroke="#c2741a" stroke-width="1.4" stroke-dasharray="0"/>
+<text x="580" y="696.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2733">count pass or fail, name every mismatch</text>
+<rect x="820" y="760" width="300" height="50" rx="8" fill="#edf7ee" stroke="#3f8a52" stroke-width="1.2" stroke-dasharray="0"/>
+<text x="970" y="789.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2733">coverage_report</text>
+<text x="570" y="72" text-anchor="middle" font-size="12" font-weight="400" fill="#64748b">one path per transfer, from a monitor to the verdict of the test</text>
+</svg>

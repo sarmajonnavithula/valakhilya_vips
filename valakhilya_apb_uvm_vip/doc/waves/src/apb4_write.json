@@ -1,0 +1,80 @@
+{
+  "head": {
+    "text": "APB4 write: strobes and protection, one wait state"
+  },
+  "bands": [
+    {
+      "from": 2,
+      "to": 3,
+      "label": "setup",
+      "kind": "setup"
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "label": "access",
+      "kind": "access"
+    }
+  ],
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "pppppppp"
+    },
+    {
+      "name": "presetn",
+      "wave": "11111111"
+    },
+    {
+      "name": "psel",
+      "wave": "00111000"
+    },
+    {
+      "name": "penable",
+      "wave": "00011000"
+    },
+    {
+      "name": "pwrite",
+      "wave": "00111000"
+    },
+    {
+      "name": "paddr",
+      "wave": "xx===xxx",
+      "data": [
+        "'h2004"
+      ]
+    },
+    {
+      "name": "pstrb",
+      "wave": "xx===xxx",
+      "data": [
+        "4'b0100"
+      ]
+    },
+    {
+      "name": "pprot",
+      "wave": "xx===xxx",
+      "data": [
+        "3'b010"
+      ]
+    },
+    {
+      "name": "pwdata",
+      "wave": "xx===xxx",
+      "data": [
+        "'hCAFEF00D"
+      ]
+    },
+    {
+      "name": "pready",
+      "wave": "00001000"
+    },
+    {
+      "name": "pslverr",
+      "wave": "00000000"
+    }
+  ],
+  "foot": {
+    "text": "pstrb selects the byte lane; pprot carries the protection attributes with the transfer"
+  }
+}

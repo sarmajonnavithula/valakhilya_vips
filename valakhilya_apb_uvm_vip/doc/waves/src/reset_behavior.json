@@ -1,0 +1,69 @@
+{
+  "head": {
+    "text": "Reset: no transfer may start while presetn is low"
+  },
+  "bands": [
+    {
+      "from": 0,
+      "to": 3,
+      "label": "reset",
+      "kind": "wait"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": "setup",
+      "kind": "setup"
+    },
+    {
+      "from": 6,
+      "to": 8,
+      "label": "access",
+      "kind": "access"
+    }
+  ],
+  "signal": [
+    {
+      "name": "pclk",
+      "wave": "pppppppppp"
+    },
+    {
+      "name": "presetn",
+      "wave": "0001111111"
+    },
+    {
+      "name": "psel",
+      "wave": "0000011100"
+    },
+    {
+      "name": "penable",
+      "wave": "0000001100"
+    },
+    {
+      "name": "pwrite",
+      "wave": "0000011100"
+    },
+    {
+      "name": "paddr",
+      "wave": "..........",
+      "spans": [
+        {
+          "from": 5,
+          "to": 8,
+          "label": "'h0004"
+        }
+      ]
+    },
+    {
+      "name": "pready",
+      "wave": "0000000100"
+    },
+    {
+      "name": "pslverr",
+      "wave": "0000000000"
+    }
+  ],
+  "foot": {
+    "text": "the driver holds every request pin low until one full cycle after presetn rises"
+  }
+}
